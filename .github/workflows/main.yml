@@ -1,0 +1,11 @@
+name: HelloTest
+
+on: [push]
+
+jobs:
+  echo:
+    runs-on: ubuntu-latest   # 실행 환경 (GitHub 제공)
+    steps:
+    - name: hello            # 코드 체크아웃
+      run: echo "Hello, This is Test!" 
+      
